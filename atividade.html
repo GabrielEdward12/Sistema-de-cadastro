@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="carregarPagina()">
+    <header>
+      <h1>Sistema de Cadastro de Alunos</h1>
+    </header>
+    <div class="container">
+      <h2 id="titulo" onmouseover="corInicial()" onmouseout="corFinal()">
+        Cadastro de Alunos
+      </h2>
+      <p id="load"></p>
+      <label>Nome:</label>
+      <br />
+      <input
+        type="text"
+        id="nome"
+        onfocus="focusInput1()"
+        onblur="blurInput1()"
+      />
+      <br /><br />
+      <label>Idade:</label>
+      <br />
+      <input
+        type="number"
+        id="idade"
+        onfocus="focusInput2()"
+        onblur="blurInput2()"
+      />
+      <br /><br />
+      <label>E-mail:</label>
+      <br />
+      <input
+        type="email"
+        id="email"
+        onfocus="focusInput3()"
+        onblur="blurInput3()"
+      />
+      <br /><br />
+      <label>Telefone:</label>
+      <br />
+      <input
+        type="tel"
+        id="telefone"
+        onfocus="focusInput4()"
+        onblur="blurInput4()"
+      />
+      <br /><br />
+      <label>Curso:</label>
+      <br />
+      <select
+        id="curso"
+        onchange="exibir()"
+        onfocus="focusInput5()"
+        onblur="blurInput5()"
+      >
+        <option value="">Selecione</option>
+        <option value="Informática">Informática</option>
+        <option value="Programação">Programação</option>
+        <option value="Redes">Redes</option>
+      </select>
+      <p id="msg"></p>
+      <br /><br />
+      <label>Data de nascimento:</label>
+      <br />
+      <input
+        type="date"
+        id="dataNascimento"
+        onfocus="focusInput6()"
+        onblur="blurInput6()"
+      />
+      <br /><br />
+      <label>Turno:</label>
+      <br />
+      <select id="turno" onfocus="focusInput7()" onblur="blurInput7()">
+        <option value="">Selecione</option>
+        <option value="matutino">Matutino</option>
+        <option value="vespertino">Vespertino</option>
+        <option value="noturno">Noturno</option>
+      </select>
+      <br /><br />
+      <div class="botoes">
+        <button onclick="verificar()" class="cadastrar">Cadastrar agora</button>
+        <button onclick="limpar()" class="limpar">Limpar</button>
+      </div>
+      <p id="mensagem"></p>
+    </div>
+    <footer>
+      <p>
+        Desenvolvido por: Gabriel Dantas Cerqueira
+        <br />
+        &copy; 2026 Sistema de Cadastro de Alunos. Todos os direitos reservados.
+      </p>
+    </footer>
+    <script src="atividade.js"></script>
+  </body>
+</html>

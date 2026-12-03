@@ -1,0 +1,154 @@
+/* Estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  color: #1f2925;
+  /* Pesquisei esse comando para deixar o estilo do fundo mais 
+    interessante (linear-gradient) */
+  background-color: #246d54;
+}
+
+header {
+  background-color: #12372a;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(18, 55, 42, 0.18);
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+.container {
+  width: 90%;
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border: 1px solid #d8e4df;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(18, 55, 42, 0.12);
+}
+
+.container h2 {
+  color: #12372a;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: #5f6b66;
+  font-weight: bold;
+}
+
+.container br {
+  display: none;
+}
+/* Configurando o estilo dos campos de entrada e seleção */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #d8e4df;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #1f7a5a;
+  box-shadow: 0 0 0 3px rgba(31, 122, 90, 0.14);
+}
+/* Fazendo o botao de cadastrar e limpar ficarem lado a lado e com espaçamento entre eles */
+.botoes {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+/* Personalizando o estilo dos botões de cadastrar e limpar */
+.cadastrar {
+  color: white;
+  background-color: #1f7a5a;
+}
+
+.limpar {
+  color: #12372a;
+  background-color: #eaf7f1;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.cadastrar:hover {
+  background-color: #196849;
+  box-shadow: 0 6px 14px rgba(31, 122, 90, 0.25);
+}
+
+.limpar:hover {
+  background-color: #d8efe4;
+}
+
+button:active {
+  transform: translateY(0);
+}
+/* Personalizando o estilo da mensagem exibida após a validação do formulário */
+#mensagem {
+  min-height: 24px;
+  margin-top: 18px;
+  text-align: center;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #196849;
+}
+#load {
+  min-height: 24px;
+  margin-top: 18px;
+  text-align: center;
+  font-weight: bold;
+  line-height: 1.5;
+}
+footer {
+  margin-top: auto;
+  padding: 18px;
+  text-align: center;
+  color: #dcebe5;
+  background-color: #12372a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer p {
+  margin: 0;
+}
+/* tornando a tela mais responsiva para dispositivos móveis, ajustando margens e 
+preenchimentos da classe container. */
+@media (max-width: 520px) {
+  .container {
+    margin: 24px auto;
+    padding: 24px 20px;
+  }
+}
